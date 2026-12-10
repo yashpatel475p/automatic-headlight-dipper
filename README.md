@@ -19,6 +19,20 @@ High-beam headlights blind oncoming drivers at night. This circuit automatically
 
 ---
 
+## Hardware Prototype & Testing
+
+### Breadboard Layout
+![Breadboard Circuit Layout](./breadboard-layout.jpeg)
+
+### Live Testing: Dark Road vs. Oncoming Bright Light
+
+| Case 1: Dark Road (LDR Covered — High Beam ON) | Case 2: Bright Light (LDR Uncovered — High Beam OFF) |
+| :---: | :---: |
+| ![Case 1 Dark Road](./case1-dark-road.jpeg) | ![Case 2 Bright Light](./case2-bright-light.jpeg) |
+| **Red High-Beam LED:** ON \| **White Low-Beam LED:** ON | **Red High-Beam LED:** OFF \| **White Low-Beam LED:** ON |
+
+---
+
 ## Circuit Components & Specifications
 
 | Component | Value / Part Number | Role in Circuit |
@@ -71,7 +85,9 @@ Verified in LTspice using a `9V` DC source and `2N2222` NPN transistor model:
 
 * [automatic-headlight-dipper.asc](./automatic-headlight-dipper.asc) — LTspice schematic file
 * [automatic-headlight-dipper.png](./automatic-headlight-dipper.png) — LTspice circuit schematic and simulation screenshot
-
+* [breadboard-layout.jpeg](./breadboard-layout.jpeg) — Top-down hardware breadboard wiring layout
+* [case1-dark-road.jpeg](./case1-dark-road.jpeg) — Live hardware test in dark condition (Red High-Beam LED ON)
+* [case2-bright-light.jpeg](./case2-bright-light.jpeg) — Live hardware test under bright light (Red High-Beam LED OFF)
 ---
 
 ## Future Improvements
