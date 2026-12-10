@@ -92,4 +92,4 @@ Verified in LTspice using a `9V` DC source and `2N2222` NPN transistor model:
 
 ## Future Improvements
 
-* Replace the single-transistor threshold stage with an **LM358
+* Replace the single-transistor threshold stage with an **LM358**
