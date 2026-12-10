@@ -13,6 +13,12 @@ High-beam headlights blind oncoming drivers at night. This circuit automatically
 
 ---
 
+## Simulation Schematic
+
+![LTspice Simulation Schematic](./automatic-headlight-dipper.png)
+
+---
+
 ## Circuit Components & Specifications
 
 | Component | Value / Part Number | Role in Circuit |
@@ -50,4 +56,24 @@ $$V_{\text{control}} = 9\text{V} \times \frac{R_{\text{LDR}}}{R_1 + R_{\text{LDR
 
 Verified in LTspice using a `9V` DC source and `2N2222` NPN transistor model:
 
-| Measured Parameter | Case 1: Dark Road (`R_LDR = 50 kΩ`) | Case 2:
+| Measured Parameter | Case 1: Dark Road (`R_LDR = 50 kΩ`) | Case 2: Bright Light (`R_LDR = 1 kΩ`) |
+| :--- | :--- | :--- |
+| **Divider Control Voltage `V(n002)`** | `6.53 V` | `0.82 V` |
+| **Transistor Base Current `Ib(Q1)`** | `116.62 µA` | `0.35 nA` (`~0 A`) |
+| **Transistor Collector Current `Ic(Q1)`** | `22.31 mA` | `76.73 nA` (`~0 A`) |
+| **High-Beam Red LED Current `I(D1)`** | **`22.43 mA` (ON)** | **`0.00 mA` (OFF)** |
+| **Low-Beam White LED Current `I(D2)`** | **`12.18 mA` (ON)** | **`12.18 mA` (ON)** |
+| **Total Supply Current `I(V1)`** | `34.73 mA` | `13.00 mA` |
+
+---
+
+## Repository Files
+
+* [automatic-headlight-dipper.asc](./automatic-headlight-dipper.asc) — LTspice schematic file
+* [automatic-headlight-dipper.png](./automatic-headlight-dipper.png) — LTspice circuit schematic and simulation screenshot
+
+---
+
+## Future Improvements
+
+* Replace the single-transistor threshold stage with an **LM358
