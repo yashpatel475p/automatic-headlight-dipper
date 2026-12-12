@@ -90,6 +90,13 @@ Verified in LTspice using a `9V` DC source and `2N2222` NPN transistor model:
 * [case2-bright-light.jpeg](./case2-bright-light.jpeg) — Live hardware test under bright light (Red High-Beam LED OFF)
 ---
 
+## PCB Design & Future Permanent Build
+
+![PCB Layout](PCB.png)
+
+This is the custom PCB design for the automatic headlight dipper circuit. It will be used for building a permanent, soldered version of the circuit.
+---
+
 ## Future Improvements
 
 * Replace the single-transistor threshold stage with an **LM358**
